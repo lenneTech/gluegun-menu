@@ -1,0 +1,13 @@
+# Keeps the pinned commits of the GitHub Actions current: one grouped pull request a month, releases at least 7 days old.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns:
+          - '*'
